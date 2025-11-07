@@ -19,7 +19,7 @@ import {
 import "bootstrap/dist/css/bootstrap.min.css";
 
 export default function VoterApp() {
-  const baseUrl = `http://localhost:8080/2300033235-backend`;
+  const baseUrl = `http://localhost:30011`;
   const [voter, setVoter] = useState({
     id: "",
     name: "",
